@@ -1,0 +1,20 @@
+{
+  "avg_daily_net_pnl_fear": 37904.0,
+  "avg_daily_net_pnl_greed": 15554.3,
+  "pnl_fear_vs_greed_ttest_pvalue": 0.0287,
+  "avg_win_rate_fear": 0.8451,
+  "avg_win_rate_greed": 0.8419,
+  "winrate_fear_vs_greed_ttest_pvalue": 0.9131,
+  "avg_trades_per_trader_fear": 64.51,
+  "avg_trades_per_trader_greed": 56.02,
+  "frequency_fear_vs_greed_ttest_pvalue": 0.3201,
+  "correlation_sentiment_value_vs_daily_pnl": -0.0786,
+  "avg_lifetime_pnl_by_frequency_segment": {
+    "Frequent Trader": 373105.465533196,
+    "Infrequent Trader": 255088.36089619584
+  },
+  "avg_lifetime_pnl_by_consistency_segment": {
+    "Consistent Winner": 272572.20340843237,
+    "Inconsistent": 355621.6230209595
+  }
+}

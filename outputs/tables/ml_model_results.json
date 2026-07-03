@@ -1,0 +1,21 @@
+{
+  "baseline_majority_class_accuracy": 0.8690476190476191,
+  "logistic_regression_accuracy": 0.8690476190476191,
+  "logistic_regression_auc": 0.4657534246575342,
+  "random_forest_accuracy": 0.8690476190476191,
+  "random_forest_auc": 0.4806973848069739,
+  "top_feature_importance": [
+    [
+      "sentiment_value",
+      0.19569443439983777
+    ],
+    [
+      "avg_trade_size_usd",
+      0.1585627794449384
+    ],
+    [
+      "cross_margin_share",
+      0.14410304844231706
+    ]
+  ]
+}
